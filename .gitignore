@@ -1,0 +1,20 @@
+# Secrets (API keys)
+.env
+
+# Personal data: your CV has your phone number and email
+data/
+
+# Vector store (rebuilt by ingest.py)
+chroma_db/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
